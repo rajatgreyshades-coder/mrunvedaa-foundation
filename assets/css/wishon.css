@@ -102,7 +102,7 @@ h5,
 h6 {
   color: var(--wishon-black);
   margin: 0;
-  letter-spacing: var(--wishon-letter-spacing);
+  /* letter-spacing: var(--wishon-letter-spacing); */
   font-family: var(--wishon-font-two);
 }
 
@@ -3637,7 +3637,7 @@ ul {
   position: relative;
   font-size: 60px;
   font-weight: 700;
-  line-height: 60px !important;
+  /* line-height: 60px !important; */
   font-family: var(--wishon-font-two) !important;
   color: var(--wishon-black);
   top: 16px;
@@ -4464,7 +4464,8 @@ ul {
 }
 
 .contact-form-box__input-box input[type="text"],
-.contact-form-box__input-box input[type="email"] {
+.contact-form-box__input-box input[type="email"],
+.contact-form-box__input-box input[type="number"] {
   height: 64px;
   border: 0;
   width: 100%;
